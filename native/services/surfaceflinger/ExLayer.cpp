@@ -180,8 +180,8 @@ void ExLayer::setAcquiredFenceIfBlit(int &fenceFd,
     }
 }
 
-bool ExLayer::canAllowGPUForProtected(const sp<const DisplayDevice>& hw) const {
-    if(isProtected() && (hw->getDisplayType() == HWC_DISPLAY_PRIMARY)) {
+bool ExLayer::canAllowGPUForProtected() const {
+    if(isProtected()) {
         return mIsGPUAllowedForProtected;
     } else {
         return false;
