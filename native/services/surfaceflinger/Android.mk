@@ -12,10 +12,10 @@ LOCAL_CFLAGS                    := -DLOG_TAG=\"ExSurfaceFlinger\"
 LOCAL_CFLAGS                    += -DHAS_CONTEXT_PRIORITY
 
 LOCAL_C_INCLUDES                += $(TARGET_OUT_HEADERS)
-LOCAL_C_INCLUDES                += hardware/qcom/display/libgralloc \
-                                   hardware/qcom/display/libqdutils \
+LOCAL_C_INCLUDES                += $(BOARD_DISPLAY_HAL)/libgralloc \
+                                   $(BOARD_DISPLAY_HAL)/libqdutils \
                                    frameworks/native/services/surfaceflinger \
-                                   vendor/qcom/opensource/display-frameworks/include
+                                   $(BOARD_QCOM_OPENSOURCE_DIR)/include
 
 LOCAL_SHARED_LIBRARIES          := libsurfaceflinger libui libgui \
                                    libbinder libutils libcutils \
