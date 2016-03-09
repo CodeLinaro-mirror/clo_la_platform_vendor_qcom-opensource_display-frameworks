@@ -15,7 +15,7 @@ LOCAL_C_INCLUDES                += $(TARGET_OUT_HEADERS)
 LOCAL_C_INCLUDES                += $(BOARD_DISPLAY_HAL)/libgralloc \
                                    $(BOARD_DISPLAY_HAL)/libqdutils \
                                    frameworks/native/services/surfaceflinger \
-                                   $(BOARD_QCOM_OPENSOURCE_DIR)/include
+                                   $(BOARD_OPENSOURCE_DIR)/include
 
 LOCAL_SHARED_LIBRARIES          := libsurfaceflinger libui libgui \
                                    libbinder libutils libcutils \
